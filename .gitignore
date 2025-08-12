@@ -1,0 +1,9 @@
+*.ipynb*
+build/
+data/
+output/
+figures/
+Assignment-1.pdf
+report.pdf
+.clang-format
+.DS_Store
